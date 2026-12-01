@@ -1,5 +1,5 @@
-CORSAIR COVE QOL TRAINER 1.2.7
-Release für Steam-Build 26758922 vom 27.11.2026
+CORSAIR COVE QOL TRAINER 1.2.8
+Release für Corsair Cove 1.8.1.251393, Steam-Build 26953258 vom 01.12.2026
 https://www.nexusmods.com/corsaircove/mods/35
 
 INSTALLATION UND UPDATE
@@ -14,6 +14,9 @@ eingebettet; keine Zwischenversion und keine weitere manuelle Installation
 ist erforderlich. Vorhandene Einstellungen bleiben erhalten. Neue Optionen
 sind standardmäßig ausgeschaltet. Originale Spielprogramme und verpackte
 Spieldaten werden nicht ersetzt.
+
+NEU IN 1.2.8
+- Alle 14 Optionen an Corsair Cove 1.8.1.251393 angepasst.
 
 NEU IN 1.2.7
 - Der Installer akzeptiert absolute UE4SS-Pfade mit . und .., wenn sie auf den
@@ -51,7 +54,7 @@ Italienisch, Spanisch, brasilianisches Portugiesisch, Polnisch, Russisch,
 Japanisch, Koreanisch, vereinfachtes und traditionelles Chinesisch.
 
 KOMPATIBILITÄT UND ENTFERNEN
-Windows 10/11 x64, statisch geprüfter Steam-Build 26758922. Nicht unterstützte
+Windows 10/11 x64, statisch geprüfter Steam-Build 26953258. Nicht unterstützte
 Spielprogramme und inkompatible vorhandene Loader werden bei der Einrichtung
 abgewiesen. Andere Mod-Kombinationen sind nicht umfassend geprüft.
 
@@ -72,14 +75,14 @@ wieder ein. Einstellungen und Installationssicherungen:
 %LOCALAPPDATA%/CorsairCoveQoL
 
 PRÜFSTAND
-Die gepackte 1.2.7-EXE bestand den Upgrade-Test mit vorhandenen Einstellungen,
-abweichender Pfadschreibweise und zusätzlichem Mod-Eintrag. 5.239 UI- und
-Setup-Prüfungen bestanden. Die 15 mitgelieferten Komponenten stimmen bytegenau
-mit Version 1.2.6 überein.
+Die gepackte 1.2.8-EXE bestand den isolierten Upgrade-Test von 1.2.7. Die
+vorhandenen Einstellungen und der zusätzliche Mod-Eintrag blieben erhalten.
+5.800 native Prüfungen, 64 Backend-Tests und 5.239 UI-/Setup-Prüfungen
+bestanden. Der Test im laufenden Spiel steht aus.
 
 Die EXE ist unsigniert. Frühere Entwicklungspakete wurden von Defender als
 DefenseEvasion.A!ml beziehungsweise Bearfoos.B!ml erkannt. Der lokale
-Defender-Scan der 1.2.7-EXE am 27.11.2026 meldete keinen Fund.
+Defender-Scan der 1.2.8-EXE am 01.12.2026 meldete keinen Fund.
 Eine offizielle Microsoft-Bestätigung als Fehlalarm liegt nicht vor.
 Bei Blockierung Schutz eingeschaltet lassen und Erkennung melden.
 Die Einrichtung verändert keine Virenschutz-Einstellungen.

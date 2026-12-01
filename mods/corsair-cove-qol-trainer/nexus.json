@@ -4,21 +4,21 @@
   "nexusGame": "corsaircove",
   "nexusModId": 35,
   "nexusUrl": "https://www.nexusmods.com/corsaircove/mods/35",
-  "pageVersion": "1.2.7",
+  "pageVersion": "1.2.8",
   "sourceStatus": "release-workspace",
-  "sourceNote": "Installer hotfix for Steam Patch 8 (1.8.0.250682), build 26758922. All 15 bundled runtime and gameplay files match 1.2.6. The packaged upgrade and 5,239 UI and setup checks passed.",
+  "sourceNote": "The packaged upgrade from 1.2.7 passed, along with 5,800 native checks, 64 backend tests and 5,239 interface and setup checks. In-game verification on build 26953258 is pending.",
   "currentFiles": [
     {
-      "fileId": 76,
+      "fileId": 78,
       "name": "Corsair Cove QoL Trainer - Single EXE",
-      "version": "1.2.7",
+      "version": "1.2.8",
       "category": "MAIN",
-      "sha256": "aec7357868dcfd7fa1cdf731373a8b5f08fc292bccb96aecc1a0991832508bb1",
-      "bytes": 9443227,
-      "downloadUrl": "https://www.nexusmods.com/corsaircove/mods/35?tab=files&file_id=76",
-      "executableSha256": "a8e4324473272ac9f0d0fccbf8b561a6b0afb200cae696f77491f1d64f396c82"
+      "sha256": "996b21fd1769b40a294bc27ea80b8fabf898f9685d8205cefed26822a7d8a59e",
+      "bytes": 9443169,
+      "downloadUrl": "https://www.nexusmods.com/corsaircove/mods/35?tab=files&file_id=78",
+      "executableSha256": "29951c6609a646d1348baeec27c403fa0bcb9a76aa6d3ae3ec28af61802af229"
     }
   ],
-  "steamBuild": 26758922,
-  "gameExecutableSha256": "5e43b0a0411141fccf45b2c7f85c58f83cd2be9b5a50feb379d0a9e2b8470ab4"
+  "steamBuild": 26953258,
+  "gameExecutableSha256": "a440385aabe73fdaf73e2908ae86be02cc7d6eec087c79f158ba3ee2a682bc3d"
 }

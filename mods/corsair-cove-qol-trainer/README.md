@@ -8,18 +8,18 @@
 
 | File / variant | Nexus file version | Nexus file ID |
 |---|---|---|
-| Corsair Cove QoL Trainer - Single EXE | 1.2.7 | 76 |
+| Corsair Cove QoL Trainer - Single EXE | 1.2.8 | 78 |
 
 File versions above are the actual download versions; the Nexus page version can differ.
 Only current published files are listed. Archived releases, comparisons and explicitly labelled tests are excluded.
 
 ## Compatibility and changes
 
-Version 1.2.7 supports **Patch 8 (1.8.0.250682), Steam build 26758922**. All 14 options are included. The installer now recognises equivalent absolute paths to the default UE4SS Mods folder and mods.txt, including paths containing `.` or `..`. See [changelog](CHANGELOG.md) and [German instructions / credits](README_DE.txt).
+Version 1.2.8 supports **Corsair Cove 1.8.1.251393, Steam build 26953258**. All 14 trainer options are included. See [changelog](CHANGELOG.md) and [German instructions / credits](README_DE.txt).
 
 ## Source and build
 
-Installer hotfix for Steam Patch 8 (1.8.0.250682), build 26758922. All 15 bundled runtime and gameplay files match 1.2.6. The packaged upgrade and 5,239 UI and setup checks passed.
+The packaged upgrade from 1.2.7 passed, along with 5,800 native checks, 64 backend tests and 5,239 interface and setup checks. In-game verification on build 26953258 is pending.
 
 See `nexus.json` for the immutable file IDs and SHA-256 values.
 Build outputs, original game data, private diagnostics and credentials are kept out of Git.

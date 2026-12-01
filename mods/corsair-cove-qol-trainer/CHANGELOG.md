@@ -1,3 +1,8 @@
+# Version 1.2.8 — 2026-12-01
+
+- Updated all 14 trainer options for Corsair Cove 1.8.1.251393 (Steam build 26953258).
+- Verified the upgrade from 1.2.7 with existing trainer settings, dotted UE4SS paths and a third-party mod entry.
+
 # Version 1.2.7 — 2026-11-27
 
 - Fixed a false loader conflict when absolute paths in UE4SS-settings.ini contain . or .. and resolve to the default Mods folder or mods.txt.
